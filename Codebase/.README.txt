@@ -1,0 +1,10 @@
+This is the working directory of the codebase for the implementation project
+
+In order to run the frontend on your device, from your terminal:
+  1. cd into the frontend folder
+  2. write: npm i
+  3. to start server: npm run dev
+
+The app would run on localhost:5173
+
+For the backend depending on which language is used I will add instructions...
