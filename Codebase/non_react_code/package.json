@@ -1,0 +1,43 @@
+{
+  "name": "divvy-route-optimizer",
+  "version": "1.0.0",
+  "description": "A web application for optimizing Divvy van driver routes in Chicago",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 5500",
+    "serve": "npx http-server -p 5500 -o",
+    "dev": "npx live-server --port=5500 --open=/index.html"
+  },
+  "keywords": [
+    "divvy",
+    "bike-sharing",
+    "route-optimization",
+    "tsp",
+    "knapsack",
+    "chicago",
+    "logistics"
+  ],
+  "author": "Group 29 - CS 440 Project",
+  "contributors": [
+    "Sam Eimiller",
+    "Aiden Kiefer",
+    "Jin Lee",
+    "Matt Sagat"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/divvy-route-optimizer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/divvy-route-optimizer/issues"
+  },
+  "homepage": "https://github.com/your-username/divvy-route-optimizer#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
