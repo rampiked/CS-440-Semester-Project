@@ -1,10 +1,39 @@
-This is the working directory of the codebase for the implementation project
+# Implementation Project Codebase
 
-In order to run the frontend on your device, from your terminal:
-  1. cd into the frontend folder
-  2. write: npm i
-  3. to start server: npm run dev
+## Running the Frontend
+1. Open your terminal and navigate into the frontend folder:
+   cd frontend
 
-The app would run on localhost:5173
+2. Install dependencies:
+   npm install
 
-For the backend depending on which language is used I will add instructions...
+3. Start the development server:
+   npm run dev
+
+The app will be available at: http://localhost:5173
+
+The frontend is built with **React (Vite)** and styled using **Tailwind CSS**.  
+- Vite Docs: https://vite.dev/guide/  
+- Tailwind Docs: https://tailwindcss.com/docs/styling-with-utility-classes  
+
+## Using Git & Branches
+To clone the repo:
+   git clone https://github.com/cs-440-at-uic/440-Group-29-Fall-2025.git
+
+Create and switch to a new branch for your work:
+   git checkout -b <your_branch_name>
+
+Save your changes:
+   git add .
+   git commit -m "your message"
+
+When you’re ready to merge into the main branch:
+   git checkout main
+   git merge <your_branch_name>
+   git push origin main
+
+Note: Make sure you pull the latest changes from `main` before merging to avoid conflicts.
+
+## Backend
+Instructions for setting up the backend will be added once the technology is finalized.
+
