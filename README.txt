@@ -1,13 +1,1 @@
-# 440-Group-N-Fall-2205
-Repository for CS 440 Group 29 for Fall 2025
-
-Note:  The presentation evaluation form and rubric are provided here for reference
-       and planning purposes.  Hard copies will be handed out in class on 
-       presentation days.  ( Unless presentations are given online, in which case
-       a Google form will be made available. )
-       
-       Similarly the Group Project Member Evaluation Rubric is provided here for 
-       reference only.  A form will be provided periodically during the term 
-       for completion by all group members.
-
-       Sam Added this to the readme!
+Note:  This repository stores two different projects that were associated with University of Illinois Chicago's CS 440 Fall 2025 semester. Myself and my group-members had one design project where we wrote extensive documentation, and one implementation project where we implemented a previous semester's design project. Also worth noting, I am currently working on our former design project, WildSnap with a group in CS 442 for the Spring 2026 semester.
